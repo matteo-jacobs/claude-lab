@@ -9,7 +9,7 @@ What it does, in plain words:
        points ("landmarks"): shoulders, elbows, wrists, hips, knees, ankles...
     3. Draws those points and the lines between them on the frame.
     4. Saves everything as a new video in output/, plus a CSV with the raw
-       landmark positions so later steps can measure your strokes.
+       landmark positions (in pixels) so step 2 can measure your strokes.
 """
 
 import argparse
@@ -90,6 +90,8 @@ def main():
         header = ["frame", "time_s"]
         for name in LANDMARK_NAMES.values():
             header += [f"{name}_x", f"{name}_y", f"{name}_visibility"]
+        # x and y are saved in pixels (not 0 to 1), so a distance across the
+        # frame and a distance up the frame mean the same thing in step 2.
         rows.writerow(header)
 
         while True:
@@ -110,7 +112,7 @@ def main():
                 row = [frames, round(timestamp_ms / 1000, 3)]
                 for i in LANDMARK_NAMES:
                     lm = landmarks[i]
-                    row += [round(lm.x, 4), round(lm.y, 4), round(lm.visibility, 3)]
+                    row += [round(lm.x * width, 1), round(lm.y * height, 1), round(lm.visibility, 3)]
                 rows.writerow(row)
 
             writer.write(frame)

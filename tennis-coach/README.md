@@ -8,8 +8,8 @@ progress tracking over sessions, and live audio feedback while you play.
 
 | Step | What you get | Main concept |
 |---|---|---|
-| **1. Pose lab** (this step) | Your skeleton drawn on a video, plus raw body data | Pose estimation, virtual environments |
-| 2. Strokes into numbers | Each stroke found automatically and measured | Peak detection, turning motion into metrics |
+| **1. Pose lab** ✅ | Your skeleton drawn on a video, plus raw body data | Pose estimation, virtual environments |
+| **2. Strokes into numbers** ✅ | Each stroke found automatically and measured | Peak detection, turning motion into metrics |
 | 3. Coach report | Compare with a pro, get one cue, refilm, check it worked | Fair before/after testing |
 | 4. Automation | Drop a video in a folder, analysis runs by itself, "Tennis IQ" over time | Automation, file watchers |
 | 5. Live feedback | Phone on the fence speaks a cue after each shot | Real-time, on-device ML |
@@ -74,3 +74,70 @@ analysing recorded videos. For live feedback in step 5 we'll switch to a lighter
 - `setup.sh`: one-time setup (installs uv and packages, downloads the model)
 - `pose_overlay.py`: reads a video, finds your skeleton, writes a skeleton video and a CSV
 - `videos/`, `output/`, `models/`: kept on your Mac only (listed in `.gitignore`)
+
+---
+
+## Step 2: Strokes into numbers
+
+### The concepts, in plain words
+
+**A signal over time.** Take your hitting wrist's position in every frame. The
+distance it moves from one frame to the next, divided by the time between frames,
+is its **speed**. Plot that speed over the whole clip and you get a curve that sits
+low while you wait and walk, then shoots up for a split second on every swing.
+
+**Smoothing.** Pose tracking jitters a little from frame to frame. A **moving average**
+(each value becomes the average of its neighbours) irons out the jitter so the
+real peaks stand out.
+
+**Peak detection.** A peak is a point higher than its neighbours. We keep peaks that
+are fast enough to be a swing (`MIN_PEAK_SPEED`) and at least `MIN_GAP_SECONDS`
+apart, so one swing isn't counted twice. This is how the script finds every stroke
+in the video automatically, with no one marking the times by hand.
+
+**Normalising (fair units).** A player far from the camera looks small, so they
+move fewer pixels for the same swing. Dividing every distance by your **torso
+length** (shoulders to hips) turns pixels into "body sizes". Measuring the wrist
+**relative to your hips** instead of the screen means a moving camera doesn't look
+like a moving wrist.
+
+**Quality checks.** Data is only as good as the tracking. The script skips a peak
+when your body was lost for some frames, the wrist was hard to see, the camera
+moved or zoomed, or the stroke is cut off at the start of the video, and tells
+you why. Throwing out bad data is a big part of real data work.
+
+**Proxies and their limits.** A phone sees a flat 2D picture, so these numbers are
+**stand-ins** (proxies) for what a coach looks at, not exact physics:
+
+| Column | What it means | Read it as |
+|---|---|---|
+| `peak_wrist_speed` | Fastest wrist speed in the swing, in torso lengths per second | Higher = faster arm |
+| `shoulder_turn` | How much the shoulders open from the backswing to the hit | Higher = more body rotation (best seen side-on) |
+| `deepest_knee_angle` | Smallest knee angle during the backswing | 180° = straight legs, lower = more bend |
+| `contact_height` | Wrist height at the fastest point, above (+) or below (-) the hips | In torso lengths |
+| `contact_reach` | Sideways distance from hips to wrist at the fastest point | In torso lengths |
+
+### Run it
+
+```bash
+uv run pose_overlay.py videos/forehand.mov     # step 1 makes the landmark CSV
+uv run find_strokes.py output/forehand_landmarks.csv
+```
+
+It guesses your hitting hand (the wrist that moves fastest). If it guesses wrong,
+add `--hand right` or `--hand left`. The table is also saved as
+`output/forehand_strokes.csv`.
+
+### Getting good numbers: filming checklist
+
+- **Fix the phone** (fence, bag or a cheap clamp). A handheld phone that follows you
+  makes the camera-move filter skip strokes.
+- **Side-on** for forehands and backhands, so shoulder turn and contact point show up.
+- **Closer is better.** You should fill at least a third of the frame height.
+- Start filming a second **before** the first stroke.
+
+### Experiment
+
+Open `find_strokes.py` and change `MIN_PEAK_SPEED` to 3, then to 15. Run it again
+each time. How many strokes does it find? Which setting finds your real strokes
+and nothing else? That's called **tuning a threshold**.
