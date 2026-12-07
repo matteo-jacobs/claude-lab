@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+models/
+output/
+# Your own videos stay on your Mac, not on GitHub.
+videos/
