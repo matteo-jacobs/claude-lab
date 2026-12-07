@@ -4,3 +4,6 @@ models/
 output/
 # Your own videos stay on your Mac, not on GitHub.
 videos/
+
+# Your personal details stay on your Mac.
+player.json

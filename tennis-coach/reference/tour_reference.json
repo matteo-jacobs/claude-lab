@@ -1,0 +1,27 @@
+{
+  "_about": "Published measurements of tour and elite players, used as a rough guide only. Lab studies use 3D motion capture at high frame rates; a phone video is 2D at 30-60 fps, which usually UNDER-estimates speeds. Compare your own trend first, these second.",
+  "forehand_wrist_speed_ms": {
+    "value": 11.0,
+    "note": "Peak wrist speed in the forward swing, 6 ATP pros (high-performance juniors: 10.3).",
+    "source": "Landlinger et al. 2010, J Sports Sci Med 9(4):643-651",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3761808"
+  },
+  "forehand_swing_path_deg": {
+    "value": 30,
+    "note": "Calculated from the same study's racket head speeds (18.7 m/s up, 33.1 m/s forward) for ATP pros. Tour players range widely: flatter hitters lower, heavy topspin higher.",
+    "source": "Landlinger et al. 2010, J Sports Sci Med 9(4):643-651",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3761808"
+  },
+  "serve_impact_height_ratio": {
+    "value": 1.62,
+    "note": "Ball impact height divided by body height, 21 ATP players (about 3.0 m for a 1.87 m player). No link was found between this ratio and serve speed.",
+    "source": "Baiget, Corbi & Lopez 2023, Biology of Sport 40(1)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9806764/"
+  },
+  "serve_front_knee_flexion_deg": {
+    "value": 64.5,
+    "note": "Front knee bend in the trophy position, pooled across all levels (spread 9.7). In this app's knee angle (180 = straight) that is about 115.",
+    "source": "Systematic review and meta-analysis of serve kinematics, Frontiers in Sports and Active Living 2024",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11260724/"
+  }
+}

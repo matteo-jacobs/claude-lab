@@ -11,6 +11,7 @@ progress tracking over sessions, and live audio feedback while you play.
 | **1. Pose lab** ✅ | Your skeleton drawn on a video, plus raw body data | Pose estimation, virtual environments |
 | **2. Strokes into numbers** ✅ | Each stroke found automatically and measured | Peak detection, turning motion into metrics |
 | **3. Coach report** ✅ | Compare with a pro, get one cue, refilm, check it worked | Fair before/after testing |
+| **3b. Player profile** ✅ | Your style, strengths and top 3 to work on, in real units | Calibration, style-aware comparison |
 | 4. Automation | Drop a video in a folder, analysis runs by itself, "Tennis IQ" over time | Automation, file watchers |
 | 5. Live feedback | Phone on the fence speaks a cue after each shot | Real-time, on-device ML |
 
@@ -193,3 +194,39 @@ Open Claude Code in this folder and try:
 
 > Read output/report.md and the stroke CSVs. Explain my one cue like a tennis coach,
 > give me a 15-minute drill for it, and tell me what number should change in my retest.
+
+---
+
+## Step 3b: Player profile
+
+### The concepts, in plain words
+
+**Calibration (real units).** Torso lengths are fair, but hard to picture. Your
+torso is about 29% of your height, so once the app knows your height it can turn
+torso lengths into metres and speeds into metres per second. Sports scientists
+call these **anthropometric ratios**.
+
+**Swing path = style.** The angle the wrist travels up through the ball shows your
+style: under 15° is a flat drive, 15 to 30° is balanced, over 30° is topspin. Tour
+players cover the whole range, so the profile **describes** your style and never
+tells you to change it.
+
+**Style-aware feedback.** The profile only compares you with tour numbers on things
+every good player shares, whatever their style: a consistent contact point,
+reaching up on the serve, and using the legs. Spin and swing shape stay yours.
+
+**Know your sources.** `reference/tour_reference.json` lists every tour number with
+the study it came from. Lab studies use 3D motion capture, while a phone sees 2D,
+so treat tour numbers as a rough guide and your own progress as the real test.
+
+**Keep personal data out of git.** Your details go in `player.json`, which is in
+`.gitignore`, because this repo is public.
+
+### Run it
+
+```bash
+cp player.example.json player.json    # once, then edit it with your height, hand and style
+uv run player_profile.py output/*_strokes.csv
+```
+
+The profile is printed and saved as `output/profile.md`.

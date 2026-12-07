@@ -26,6 +26,7 @@ Making the numbers fair:
 
 import argparse
 import csv
+import math
 import sys
 from pathlib import Path
 
@@ -79,6 +80,13 @@ def find_peaks(speed, min_height, min_gap):
         if all(abs(i - k) >= min_gap for k in kept):
             kept.append(i)
     return sorted(kept)
+
+
+def swing_angle(wrist_rel, p, half=2):
+    """Angle of the wrist's movement around frame p: 0 = level, 90 = straight up."""
+    a, b = wrist_rel[max(0, p - half)], wrist_rel[min(len(wrist_rel) - 1, p + half)]
+    dx, dy = b[0] - a[0], -(b[1] - a[1])  # minus because image y points down
+    return round(math.degrees(math.atan2(dy, abs(dx))))
 
 
 def main():
@@ -154,7 +162,7 @@ def main():
 
     out_path = args.landmarks.with_name(args.landmarks.name.replace("_landmarks.csv", "_strokes.csv"))
     fields = ["stroke", "time_s", "peak_wrist_speed", "shoulder_turn", "deepest_knee_angle",
-              "contact_height", "contact_reach"]
+              "contact_height", "contact_reach", "swing_path_angle"]
     results = []
     for n, p in enumerate(peaks, start=1):
         before = slice(max(0, p - window), p + 1)
@@ -173,6 +181,10 @@ def main():
             "contact_height": round(-wrist_rel[p, 1], 2),
             # Sideways distance from hips to wrist at the fastest point, in torso lengths.
             "contact_reach": round(abs(wrist_rel[p, 0]), 2),
+            # Direction the wrist is travelling at the fastest point, in degrees above
+            # horizontal. Low-to-high (big angle) = topspin swing, flatter (small) = drive.
+            # Only meaningful when filmed side-on.
+            "swing_path_angle": swing_angle(wrist_rel, p),
         })
 
     with open(out_path, "w", newline="") as f:
@@ -181,10 +193,10 @@ def main():
         w.writerows(results)
 
     print(f"Found {len(results)} strokes:\n")
-    print(f"{'#':>2} {'time':>6} {'speed':>6} {'turn':>5} {'knee':>5} {'height':>7} {'reach':>6}")
+    print(f"{'#':>2} {'time':>6} {'speed':>6} {'turn':>5} {'knee':>5} {'height':>7} {'reach':>6} {'path':>5}")
     for r in results:
         print(f"{r['stroke']:>2} {r['time_s']:>5}s {r['peak_wrist_speed']:>6} {r['shoulder_turn']:>5} "
-              f"{str(r['deepest_knee_angle']) or '?':>4}° {r['contact_height']:>7} {r['contact_reach']:>6}")
+              f"{str(r['deepest_knee_angle']) or '?':>4}° {r['contact_height']:>7} {r['contact_reach']:>6} {r['swing_path_angle']:>4}°")
     print(f"\nSaved to {out_path}")
 
 

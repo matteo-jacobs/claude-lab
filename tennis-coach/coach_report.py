@@ -35,6 +35,7 @@ METRICS = {
     "deepest_knee_angle": "knee bend (angle)",
     "contact_height": "contact height",
     "contact_reach": "contact reach",
+    "swing_path_angle": "swing path (degrees up)",
 }
 
 # How big a difference has to be before a coach would notice it. Used to compare
@@ -45,6 +46,7 @@ NOTICEABLE = {
     "deepest_knee_angle": 10.0,  # degrees
     "contact_height": 0.3,       # torso lengths
     "contact_reach": 0.3,        # torso lengths
+    "swing_path_angle": 10.0,    # degrees
 }
 
 # What to say for each measurement. "low" = you're lower than the target, "high" = higher,
@@ -114,7 +116,8 @@ def load_strokes(paths):
             for row in csv.DictReader(f):
                 stroke = {"clip": path.name.replace("_strokes.csv", ""), "time_s": row["time_s"]}
                 for m in METRICS:
-                    stroke[m] = float(row[m]) if row[m] != "" else None
+                    value = row.get(m, "")
+                    stroke[m] = float(value) if value not in ("", None) else None
                 stroke["type"] = "serve" if stroke["contact_height"] > SERVE_HEIGHT else "groundstroke"
                 date = re.match(r"\d{4}-\d{2}-\d{2}", stroke["clip"])
                 stroke["day"] = date.group(0) if date else "undated"
@@ -173,7 +176,9 @@ def main():
         mine_strokes = [s for s in strokes if s["type"] == kind]
         if not mine_strokes:
             continue
-        mine = {m: summary(mine_strokes, m) for m in METRICS}
+        # Swing path only means something for side-on groundstrokes, not serves.
+        mine = {m: summary(mine_strokes, m) for m in METRICS
+                if not (kind == "serve" and m == "swing_path_angle")}
         pro_kind = [s for s in pro_strokes if s["type"] == kind]
         pro = {m: summary(pro_kind, m) for m in METRICS} if len(pro_kind) >= 2 else None
 
@@ -181,7 +186,7 @@ def main():
         header = "| Measurement | Your average | Your spread |" + (" Pro average |" if pro else "")
         lines += [header, "|---|---|---|" + ("---|" if pro else "")]
         for m, label in METRICS.items():
-            s = mine[m]
+            s = mine.get(m)
             if not s:
                 continue
             row = f"| {label} | {s['mean']:.2f} | ±{s['spread']:.2f} |"
@@ -212,7 +217,7 @@ def main():
                   + ("spread got smaller." if direction == "spread" else "moved toward the pro.")]
         lines += ["", "Strokes:", ""]
         lines += [f"- {s['clip']} at {s['time_s']}s: " + ", ".join(
-            f"{METRICS[m]} {s[m]}" for m in METRICS if s[m] is not None) for s in mine_strokes]
+            f"{METRICS[m]} {s[m]}" for m in mine if s[m] is not None) for s in mine_strokes]
 
     OUTPUT_DIR.mkdir(exist_ok=True)
     out = OUTPUT_DIR / "report.md"
