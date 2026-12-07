@@ -10,7 +10,7 @@ progress tracking over sessions, and live audio feedback while you play.
 |---|---|---|
 | **1. Pose lab** ✅ | Your skeleton drawn on a video, plus raw body data | Pose estimation, virtual environments |
 | **2. Strokes into numbers** ✅ | Each stroke found automatically and measured | Peak detection, turning motion into metrics |
-| 3. Coach report | Compare with a pro, get one cue, refilm, check it worked | Fair before/after testing |
+| **3. Coach report** ✅ | Compare with a pro, get one cue, refilm, check it worked | Fair before/after testing |
 | 4. Automation | Drop a video in a folder, analysis runs by itself, "Tennis IQ" over time | Automation, file watchers |
 | 5. Live feedback | Phone on the fence speaks a cue after each shot | Real-time, on-device ML |
 
@@ -141,3 +141,55 @@ add `--hand right` or `--hand left`. The table is also saved as
 Open `find_strokes.py` and change `MIN_PEAK_SPEED` to 3, then to 15. Run it again
 each time. How many strokes does it find? Which setting finds your real strokes
 and nothing else? That's called **tuning a threshold**.
+
+---
+
+## Step 3: Coach report
+
+### The concepts, in plain words
+
+**Average and spread.** Your *average* is what you usually do. Your *spread*
+(standard deviation) is how much it changes from one stroke to the next. A small
+spread means a repeatable stroke.
+
+**Comparing different units.** Knee bend is in degrees, contact height is in torso
+lengths. To decide which one matters most, the script divides each spread by a
+"noticeable difference" (`NOTICEABLE` in `coach_report.py`). A score of 2.0 means
+"this changes twice as much as a coach would notice".
+
+**One cue.** Ten tips at once don't stick. The report picks one:
+- **With a pro reference** (`--pro`): the measurement where you are furthest from the
+  pro, counted in your own spreads, so a gap only counts if it's bigger than your normal
+  stroke-to-stroke wobble.
+- **Without one:** your least consistent measurement. Consistency first.
+
+**A fair before/after test.** To know if the cue worked, the only thing that should
+change between two videos is you. Same camera spot, same angle, same distance,
+same kind of ball (feed or rally). Then compare the two reports.
+
+### Run it
+
+```bash
+# Name videos with the date first so the report can group by day:
+#   videos/2026-12-07_forehand.mov
+uv run coach_report.py output/*_strokes.csv
+```
+
+The report is printed and saved as `output/report.md`.
+
+**Pro comparison:** find a slow-motion, side-on video of a pro hitting the same stroke
+(a screen recording works), save it as `videos/pro_forehand.mov` and run steps 1 and 2
+on it. Then:
+
+```bash
+uv run coach_report.py output/2026-*_strokes.csv --pro output/pro_forehand_strokes.csv
+```
+
+The pro's clip must be filmed from the same angle as yours, or the comparison isn't fair.
+
+### Ask Claude to coach you
+
+Open Claude Code in this folder and try:
+
+> Read output/report.md and the stroke CSVs. Explain my one cue like a tennis coach,
+> give me a 15-minute drill for it, and tell me what number should change in my retest.
