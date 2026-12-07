@@ -2,13 +2,54 @@
   "_how_to": "One entry per match. Use 'near'/'far' when a clip shows one player from one end, or 'by_shirt' when the two players switch ends during the match. 'skip' ignores a track.",
   "skip_far_tracks": true,
   "clips": [
-    {"clip_starts_with": "2012_US_Open_Djokovic_point", "near": "Novak Djokovic"},
-    {"clip_starts_with": "2012_US_Open_Schiavone_rally", "near": "Francesca Schiavone"},
-    {"clip_starts_with": "Carlos_Alcaraz_vs._Wu_Yibing", "by_shirt": {"white": "PENDING", "other": "PENDING"}},
-    {"clip_starts_with": "Aryna_Sabalenka_vs._Qinwen_Zheng", "near": "PENDING"},
-    {"clip_starts_with": "2024_US_Open._Grigor_Dimitrov_vs._Frances_Tiafoe", "near": "PENDING"},
-    {"clip_starts_with": "Federer_v._Clilic_Practice", "near": "PENDING"},
-    {"clip_starts_with": "Final_ATP_Vi", "near": "PENDING"},
-    {"clip_starts_with": "Wave_at_Alcaraz", "near": "skip"}
-  ]
+    {
+      "clip_starts_with": "2012_US_Open_Djokovic_point",
+      "near": "Novak Djokovic",
+      "view": "side"
+    },
+    {
+      "clip_starts_with": "2012_US_Open_Schiavone_rally",
+      "near": "Francesca Schiavone",
+      "view": "side"
+    },
+    {
+      "clip_starts_with": "Carlos_Alcaraz_vs._Wu_Yibing",
+      "by_shirt": {
+        "white": "Wu Yibing",
+        "other": "Carlos Alcaraz"
+      },
+      "_source": "Alcaraz wore a brown Nike tank top over a white undershirt vs Wu (Flashscore, Sept 2026)",
+      "view": "stadium"
+    },
+    {
+      "clip_starts_with": "Aryna_Sabalenka_vs._Qinwen_Zheng",
+      "near": "Aryna Sabalenka",
+      "_source": "Sabalenka in black, Zheng in moss green (Sportskeeda, 2024 US Open QF outfits)",
+      "view": "stadium"
+    },
+    {
+      "clip_starts_with": "2024_US_Open._Grigor_Dimitrov_vs._Frances_Tiafoe",
+      "near": "Frances Tiafoe",
+      "_source": "Tiafoe in lavender, Dimitrov in lime (Sportskeeda, 2024 US Open QF outfits)",
+      "view": "stadium"
+    },
+    {
+      "clip_starts_with": "Federer_v._Clilic_Practice",
+      "near": "skip",
+      "_note": "not identifiable from the clip",
+      "view": "stadium"
+    },
+    {
+      "clip_starts_with": "Final_ATP_Vi",
+      "near": "skip",
+      "_note": "not identifiable from the clip",
+      "view": "stadium"
+    },
+    {
+      "clip_starts_with": "Wave_at_Alcaraz",
+      "near": "skip",
+      "view": "stadium"
+    }
+  ],
+  "_views": "view = 'side' (camera level with the player, side-on: style numbers are fair) or 'stadium' (high up in the stands: swing path and knee angle get distorted, so they are not used for style matching)"
 }

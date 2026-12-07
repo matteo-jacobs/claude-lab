@@ -33,9 +33,15 @@ OUT = HERE / "output"
 
 STYLE = {  # measurement -> how big a difference counts as "1 unit" of style difference
     "swing_path_angle": 10.0,
-    "shoulder_turn": 0.15,
     "deepest_knee_angle": 15.0,
 }
+
+
+def view_for(stem, labels):
+    for rule in labels["clips"]:
+        if stem.startswith(rule["clip_starts_with"]):
+            return rule.get("view", "stadium")
+    return "stadium"
 
 
 def label_for(stem, side, labels):
@@ -90,7 +96,15 @@ def main():
                 if not name or name == "skip":
                     unlabelled += 1
                     break
-                by_player.setdefault(name, []).extend(load_strokes([path]))
+                strokes = load_strokes([path])
+                if view_for(clip, labels) != "side":
+                    # Filmed from high up: the camera angle bends swing path and knee angle,
+                    # so keep only the measurements that survive a high camera.
+                    for st in strokes:
+                        st["swing_path_angle"] = st["deepest_knee_angle"] = None
+                for st in strokes:
+                    st["view"] = view_for(clip, labels)
+                by_player.setdefault(name, []).extend(strokes)
                 break
 
     lines = ["# Pro profiles", "",
@@ -104,9 +118,16 @@ def main():
         p = summarise(ground)
         profiles[name] = p
         path = p.get("swing_path_angle", (None,))[0]
-        style = "?" if path is None else ("flat drive" if path < 15 else "balanced" if path < 30 else "topspin")
-        lines.append(f"- **{name}** ({p['n']} groundstrokes): swing path {path:.0f}° ({style})"
-                     if path is not None else f"- **{name}** ({p['n']} groundstrokes)")
+        views = sorted({s["view"] for s in ground})
+        speed = p.get("peak_wrist_speed", (None,))[0]
+        if path is not None:
+            style = "flat drive" if path < 15 else "balanced" if path < 30 else "topspin"
+            lines.append(f"- **{name}** ({p['n']} groundstrokes, {'/'.join(views)} view): "
+                         f"swing path {path:.0f}° ({style})")
+        else:
+            lines.append(f"- **{name}** ({p['n']} groundstrokes, stadium view only): style can't be "
+                         "measured from this camera angle"
+                         + (f"; wrist speed {speed:.1f} torso lengths/s" if speed else ""))
 
     if args.me:
         me = summarise([s for s in load_strokes(args.me) if s["type"] == "groundstroke"])

@@ -1,0 +1,82 @@
+# Credits
+
+All clips from Wikimedia Commons. Used for personal analysis; credit the author if you share anything made from them.
+
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_03.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_03.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_05.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_05.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_06.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_06.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_04.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_04.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_08.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_08.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_11.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_11.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_20.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_20.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_19.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_19.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_18.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_18.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_22.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_22.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_24.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_24.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_27.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_27.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_26.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_26.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_30.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_30.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_31.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_31.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_32.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_32.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_36.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_36.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_37.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_37.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_44.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_44.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_46.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_46.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_47.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_47.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_51.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_51.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_53.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_53.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_57.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_57.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_56.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_56.webm
+- Wave_at_Alcaraz–Tsitsipas_practice_at_the_2023_French_Open.webm: CC BY-SA 4.0, by Hameltion, https://commons.wikimedia.org/wiki/File:Wave_at_Alcaraz%E2%80%93Tsitsipas_practice_at_the_2023_French_Open.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_02.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_02.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_07.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_07.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_10.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_10.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_09.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_09.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_12.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_12.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_15.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_15.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_14.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_14.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_13.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_13.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_17.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_17.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_16.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_16.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_21.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_21.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_25.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_25.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_33.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_33.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_34.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_34.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_35.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_35.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_38.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_38.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_40.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_40.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_41.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_41.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_43.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_43.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_45.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_45.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_49.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_49.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_50.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_50.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_52.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_52.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_55.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_55.webm
+- HiSense_Arena_live_-_Lu_vs_Monfils.webm: CC BY-SA 2.0, by JC, https://commons.wikimedia.org/wiki/File:HiSense_Arena_live_-_Lu_vs_Monfils.webm
+- Federer_v._Clilic_Practice_with_Crowd.webm: CC BY-SA 2.0, by JC, https://commons.wikimedia.org/wiki/File:Federer_v._Clilic_Practice_with_Crowd.webm
+- 2012_US_Open_Djokovic_point.webm: CC BY-SA 2.0, by JC, https://commons.wikimedia.org/wiki/File:2012_US_Open_Djokovic_point.webm
+- 2024_US_Open._Grigor_Dimitrov_vs._Frances_Tiafoe.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:2024_US_Open._Grigor_Dimitrov_vs._Frances_Tiafoe.webm
+- Aryna_Sabalenka_vs._Qinwen_Zheng_in_a_quarterfinals_of_the_2024_US_Open_-_20.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Aryna_Sabalenka_vs._Qinwen_Zheng_in_a_quarterfinals_of_the_2024_US_Open_-_20.webm
+- Jessica_Pegula_(2026_US_Open).webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Jessica_Pegula_%282026_US_Open%29.webm
+- Jessica_Pegula_vs._Leylah_Fernandez_(2026_US_Open).webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Jessica_Pegula_vs._Leylah_Fernandez_%282026_US_Open%29.webm
+- Jessica_Pegula_vs._Leylah_Fernandez_(2026_US_Open)_-_01.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Jessica_Pegula_vs._Leylah_Fernandez_%282026_US_Open%29_-_01.webm
+- Jessica_Pegula_vs._Leylah_Fernandez_(2026_US_Open)_-_02.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Jessica_Pegula_vs._Leylah_Fernandez_%282026_US_Open%29_-_02.webm
+- Jessica_Pegula_vs._Leylah_Fernandez_(2026_US_Open)_-_03.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Jessica_Pegula_vs._Leylah_Fernandez_%282026_US_Open%29_-_03.webm
+- Jessica_Pegula_vs._Leylah_Fernandez_(2026_US_Open)_-_05.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Jessica_Pegula_vs._Leylah_Fernandez_%282026_US_Open%29_-_05.webm
+- Jessica_Pegula_vs._Leylah_Fernandez_(2026_US_Open)_-_04.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Jessica_Pegula_vs._Leylah_Fernandez_%282026_US_Open%29_-_04.webm
+- Jessica_Pegula_vs._Leylah_Fernandez_(2026_US_Open)_-_06.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Jessica_Pegula_vs._Leylah_Fernandez_%282026_US_Open%29_-_06.webm
+- Jessica_Pegula_vs._Leylah_Fernandez_(2026_US_Open)_-_07.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Jessica_Pegula_vs._Leylah_Fernandez_%282026_US_Open%29_-_07.webm
+- Jessica_Pegula_vs._Leylah_Fernandez_(2026_US_Open)_-_09.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Jessica_Pegula_vs._Leylah_Fernandez_%282026_US_Open%29_-_09.webm
+- Jessica_Pegula_vs._Leylah_Fernandez_(2026_US_Open)_-_10.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Jessica_Pegula_vs._Leylah_Fernandez_%282026_US_Open%29_-_10.webm
+- Jessica_Pegula_vs._Leylah_Fernandez_(2026_US_Open)_-_08.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Jessica_Pegula_vs._Leylah_Fernandez_%282026_US_Open%29_-_08.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_01.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_01.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_23.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_23.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_28.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_28.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_29.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_29.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_39.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_39.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_42.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_42.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_48.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_48.webm
+- Carlos_Alcaraz_vs._Wu_Yibing_(2026_US_Open)_-_54.webm: CC BY-SA 4.0, by Oleg Yunakov, https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_vs._Wu_Yibing_%282026_US_Open%29_-_54.webm
+- Final_ATP_Viña_2012_Berlocq_-_Monaco.webm: CC BY 3.0, by Vicente Alti, https://commons.wikimedia.org/wiki/File:Final_ATP_Vi%C3%B1a_2012_Berlocq_-_Monaco.webm
+- 2012_US_Open_Schiavone_rally.webm: CC BY-SA 2.0, by JC, https://commons.wikimedia.org/wiki/File:2012_US_Open_Schiavone_rally.webm
+- Anna_Kalinskaya_Wimbledon_Qualifying_2019.webm: CC BY-SA 4.0, by John Lees Edmondson, https://commons.wikimedia.org/wiki/File:Anna_Kalinskaya_Wimbledon_Qualifying_2019.webm
