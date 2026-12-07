@@ -1,0 +1,14 @@
+{
+  "_how_to": "One entry per match. Use 'near'/'far' when a clip shows one player from one end, or 'by_shirt' when the two players switch ends during the match. 'skip' ignores a track.",
+  "skip_far_tracks": true,
+  "clips": [
+    {"clip_starts_with": "2012_US_Open_Djokovic_point", "near": "Novak Djokovic"},
+    {"clip_starts_with": "2012_US_Open_Schiavone_rally", "near": "Francesca Schiavone"},
+    {"clip_starts_with": "Carlos_Alcaraz_vs._Wu_Yibing", "by_shirt": {"white": "PENDING", "other": "PENDING"}},
+    {"clip_starts_with": "Aryna_Sabalenka_vs._Qinwen_Zheng", "near": "PENDING"},
+    {"clip_starts_with": "2024_US_Open._Grigor_Dimitrov_vs._Frances_Tiafoe", "near": "PENDING"},
+    {"clip_starts_with": "Federer_v._Clilic_Practice", "near": "PENDING"},
+    {"clip_starts_with": "Final_ATP_Vi", "near": "PENDING"},
+    {"clip_starts_with": "Wave_at_Alcaraz", "near": "skip"}
+  ]
+}

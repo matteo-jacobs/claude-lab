@@ -21,4 +21,11 @@ if [ ! -f models/pose_landmarker_heavy.task ]; then
     https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_heavy/float16/latest/pose_landmarker_heavy.task
 fi
 
+# 4. The person detector used by pro_pose.py for wide stadium clips (about 23 MB).
+if [ ! -f models/efficientdet_lite2.tflite ]; then
+  echo "Downloading the person detector..."
+  curl -L -o models/efficientdet_lite2.tflite \
+    https://storage.googleapis.com/mediapipe-models/object_detector/efficientdet_lite2/float32/latest/efficientdet_lite2.tflite
+fi
+
 echo "All set. Put a video in videos/ and run: uv run pose_overlay.py videos/<your-video>.mov"

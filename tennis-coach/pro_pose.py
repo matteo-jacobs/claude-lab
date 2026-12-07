@@ -137,7 +137,7 @@ def main():
     total = 0
     for n, frame in enumerate(read_frames()):
         total += 1
-        if any(lost):
+        if any(l in (1, 6, 16) or (l and l % 15 == 0) for l in lost):  # retry soon, then less often
             # Lost someone (fast movement or the camera panned): look for them again,
             # using the same rule as at the start (tallest person on their side of the net).
             for i, (c, h) in enumerate(pick_players([detect_people(detector, frame)], frame.shape[0])):
@@ -190,6 +190,34 @@ def main():
     if still is not None:
         cv2.imwrite(str(HERE / "output" / f"{args.video.stem}_players.jpg"),
                     cv2.resize(still, (1280, int(still.shape[0] * 1280 / still.shape[1]))))
+    # Throw away tracks that aren't a second player: someone who barely moves (a line
+    # judge or ball kid) or a copy of the other track (both locked onto the same person).
+    def hips(rows):
+        cols = [list(LANDMARK_NAMES).index(j) for j in (23, 24)]
+        return {r[0]: np.mean([[r[2 + 3 * c], r[3 + 3 * c]] for c in cols], axis=0) for r in rows}
+    if "far" in out_rows and out_rows["far"]:
+        far, near = hips(out_rows["far"]), hips(out_rows.get("near", []))
+        body = np.median(sizes) if sizes else 200
+        moved = np.ptp(np.array(list(far.values())), axis=0).max() if len(far) > 1 else 0
+        shared = [f for f in far if f in near]
+        same = shared and np.median([np.linalg.norm(far[f] - near[f]) for f in shared]) < 0.5 * body
+        if moved < 0.4 * body or same:
+            print("far track dropped:", "same person as near" if same else "hardly moves (not a player)")
+            del out_rows["far"]
+
+    # A real person can't teleport. If the hips jump more than ~2 torso lengths between
+    # two frames too often, the tracker kept switching between people: drop that track.
+    for name in list(out_rows):
+        rows = out_rows[name]
+        if len(rows) < 10:
+            continue
+        h = np.array(list(hips(rows).values()))
+        torso = np.median([np.hypot(r[2] - r[2 + 3 * 6], r[3] - r[3 + 3 * 6]) for r in rows])
+        jumps = np.mean(np.linalg.norm(np.diff(h, axis=0), axis=1) > 2 * torso)
+        if jumps > 0.05:
+            print(f"{name} track dropped: it jumped between people in {jumps:.0%} of frames")
+            del out_rows[name]
+
     header = ["frame", "time_s"]
     for lname in LANDMARK_NAMES.values():
         header += [f"{lname}_x", f"{lname}_y", f"{lname}_visibility"]
